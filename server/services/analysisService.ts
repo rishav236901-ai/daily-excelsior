@@ -1,7 +1,9 @@
-import { PDFData, AnalysisReport, DuplicateResult } from '../types/index.js';
-import { analyzeNewsContent, analyzeAdvertisements, validateDatelines } from './geminiService.js';
-import { findDuplicateNews, findDatelineDuplicates } from './duplicateDetector.js';
-import { categorizeAdvertisement, generateAdStatistics } from './adCategorizer.js';
+import { PDFData, AnalysisReport, DuplicateResult } from '../types/index';
+import { analyzeNewsContent, analyzeAdvertisements, validateDatelines } from './geminiService';
+import { pdfProcessor } from './pdfProcessor';
+import { duplicateDetector } from './duplicateDetector';
+import { adCategorizer } from './adCategorizer';
+import { geminiService } from './geminiService';
 
 export async function generateAnalysisReport(pdfData: PDFData): Promise<AnalysisReport> {
   console.log('📊 Generating comprehensive analysis report...');

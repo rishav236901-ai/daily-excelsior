@@ -1,7 +1,7 @@
 import express from 'express';
 import path from 'path';
 import fs from 'fs-extra';
-import { exportReportToJSON, exportReportToCSV } from '../services/analysisService.js';
+import { exportReportToJSON, exportReportToCSV } from '../services/analysisService';
 
 const router = express.Router();
 

@@ -3,8 +3,8 @@ import multer from 'multer';
 import path from 'path';
 import { v4 as uuidv4 } from 'uuid';
 import fs from 'fs-extra';
-import { processPDF } from '../services/pdfProcessor.js';
-import { generateAnalysisReport } from '../services/analysisService.js';
+import { processPDF } from '../services/pdfProcessor';
+import { generateAnalysisReport } from '../services/analysisService';
 
 const router = express.Router();
 

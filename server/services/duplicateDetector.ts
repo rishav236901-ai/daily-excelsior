@@ -1,4 +1,5 @@
-import { NewsArticle } from '../types/index.js';
+import { NewsArticle } from '../types/index';
+import { geminiService } from './geminiService';
 import stringSimilarity from 'string-similarity';
 
 interface DuplicateResult {

@@ -4,9 +4,9 @@ import dotenv from 'dotenv';
 import path from 'path';
 import fs from 'fs-extra';
 import { fileURLToPath } from 'url';
-import { uploadRouter } from './routes/upload.js';
-import { analysisRouter } from './routes/analysis.js';
-import { reportsRouter } from './routes/reports.js';
+import { uploadRouter } from './routes/upload';
+import { analysisRouter } from './routes/analysis';
+import { reportsRouter } from './routes/reports';
 
 dotenv.config();
 

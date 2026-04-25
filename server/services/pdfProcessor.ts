@@ -3,8 +3,8 @@ import { v4 as uuidv4 } from 'uuid';
 import fs from 'fs-extra';
 import path from 'path';
 import { fromPath } from 'pdf2pic';
-import Tesseract from 'tesseract.js';
-import { PDFData, PageData, NewsArticle, Advertisement } from '../types/index.js';
+import { geminiService } from './geminiService';
+import { PDFData, PageData, NewsArticle, Advertisement } from '../types/index';
 
 interface ProcessingOptions {
   issueDate: Date;

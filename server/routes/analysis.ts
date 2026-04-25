@@ -1,8 +1,8 @@
 import express from 'express';
 import { v4 as uuidv4 } from 'uuid';
-import { analyzeNewsContent, analyzeAdvertisements, validateDatelines } from '../services/geminiService.js';
-import { findDuplicateNews } from '../services/duplicateDetector.js';
-import { categorizeAdvertisement } from '../services/adCategorizer.js';
+import { analyzeNewsContent, analyzeAdvertisements, validateDatelines } from '../services/geminiService';
+import { findDuplicateNews } from '../services/duplicateDetector';
+import { categorizeAdvertisement } from '../services/adCategorizer';
 
 const router = express.Router();
 

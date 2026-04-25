@@ -1,4 +1,5 @@
-import { Advertisement } from '../types/index.js';
+import { Advertisement } from '../types/index';
+import { geminiService } from './geminiService';
 
 interface CategorizationResult {
   primary: string;
