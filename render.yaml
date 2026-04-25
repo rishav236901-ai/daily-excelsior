@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: daily-excelsior-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MAX_FILE_SIZE
+        value: 100
+      - key: TEMP_DIR
+        value: /tmp/temp
+      - key: UPLOADS_DIR
+        value: /tmp/uploads
+    disk:
+      name: uploads
+      mountPath: /tmp/uploads
+      sizeGB: 1
