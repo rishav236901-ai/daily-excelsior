@@ -4,7 +4,7 @@ const isDevelopment = import.meta.env.DEV;
 
 export const API_BASE_URL = isDevelopment 
   ? '/api'  // Uses Vite proxy in development
-  : 'https://daily-excelsior-backend.onrender.com/api'; // Your Render backend URL
+  : 'https://daily-excelsior-backend.onrender.com/api'; // REPLACE_WITH_YOUR_RENDER_URL
 
 // Update this after deploying backend:
 // 1. Deploy backend to Render
